@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on developing python-based applications and strengthening my backend development skills.<br>👯 I’m looking to collaborate on open-source projects involving Python, Django, REST APIs, and AI.<br>🤝 I’m looking for help with Backend architecture, scalable application development, and open-source contribution.<br>🌱 I’m currently learning Django, REST API development, PostgreSQL, DSA and AI.<br>💬 Ask me about Python, OOP, Machine Learning, LLM fine-tuning, and AI-powered applications.<br>⚡ Fun fact I love turning ideas into code and exploring the intersection of software engineering.
+🔭 I’m currently working on developing python-based applications and strengthening my backend development, DSA and AI skills.<br>👯 I’m looking to collaborate on open-source projects involving Python, Django, REST APIs, and AI.<br>🤝 I’m looking for help with Backend architecture, scalable application development, and open-source contribution.<br>🌱 I’m currently learning Django, REST API development, PostgreSQL, DSA and AI.<br>💬 Ask me about Python, OOP, Machine Learning, LLM fine-tuning, and AI-powered applications.<br>⚡ Fun fact I love turning ideas into code and exploring the intersection of software engineering.
 
 
 ## 🌐 Socials:
